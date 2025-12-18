@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Resource Hub — Resources</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">CR</div>
+        <div class="site-title">
+          <h1>Community Resource Hub</h1>
+          <p class="small">Resources Directory</p>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-match="index.html">Home</a></li>
+          <li><a href="resources.html" data-match="resources.html" class="active">Resources</a></li>
+          <li><a href="spotlight.html" data-match="spotlight.html">Spotlight</a></li>
+          <li><a href="events.html" data-match="events.html">Events</a></li>
+          <li><a href="submit.html" data-match="submit.html">Submit Resource</a></li>
+          <li><a href="references.html" data-match="references.html">References</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px 0">Find Local Support</h2>
+      <p class="small">Browse our list of organizations, assistance programs, and services.</p>
+
+      <div class="searchbar" style="margin-top:12px">
+        <input id="q" class="input" placeholder="Search by organization or keyword">
+        <select id="category" class="input" style="width:220px">
+          <option>All</option>
+          <option>Food</option>
+          <option>Education</option>
+          <option>Social Services</option>
+          <option>Environment</option>
+        </select>
+      </div>
+
+      <div id="resources-list" style="margin-top:14px"></div>
+    </section>
+
+    <footer class="footer">
+      If you want to suggest a resource, please use the <a href="submit.html">Submit Resource</a> page.
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

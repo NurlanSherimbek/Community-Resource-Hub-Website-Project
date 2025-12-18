@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Community Resource Hub — Submit Resource</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">CR</div>
+        <div class="site-title">
+          <h1>Community Resource Hub</h1>
+          <p class="small">Submit a Resource</p>
+        </div>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html" data-match="index.html">Home</a></li>
+          <li><a href="resources.html" data-match="resources.html">Resources</a></li>
+          <li><a href="spotlight.html" data-match="spotlight.html">Spotlight</a></li>
+          <li><a href="events.html" data-match="events.html">Events</a></li>
+          <li><a href="submit.html" data-match="submit.html" class="active">Submit Resource</a></li>
+          <li><a href="references.html" data-match="references.html">References</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2 style="margin:0 0 8px 0">📝 Suggest a New Community Resource</h2>
+      <p class="small">Use the form below to suggest an organization, service, or event. (Replace this with a Google Form embed for production.)</p>
+
+      <form id="submit-resource-form" style="margin-top:12px">
+        <label class="small">Organization Name</label>
+        <input name="name" class="input" required>
+
+        <label class="small" style="margin-top:8px">Description</label>
+        <textarea name="description" class="input" rows="4" required></textarea>
+
+        <label class="small" style="margin-top:8px">Contact / Email / Phone</label>
+        <input name="contact" class="input">
+
+        <label class="small" style="margin-top:8px">Website (optional)</label>
+        <input name="website" class="input">
+
+        <label class="small" style="margin-top:8px">Category</label>
+        <select name="category" class="input">
+          <option>Social Services</option>
+          <option>Food</option>
+          <option>Education</option>
+          <option>Environment</option>
+          <option>Other</option>
+        </select>
+
+        <p style="margin-top:12px">
+          <button class="btn" type="submit">Submit Resource</button>
+        </p>
+
+        <p class="small"><strong>Note:</strong> This demo saves submissions to your browser. For live collection, replace the form with a Google Form embed or set the form `action` to your server endpoint.</p>
+      </form>
+    </section>
+
+    <footer class="footer">
+      Thank you for helping keep our directory up to date.
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
